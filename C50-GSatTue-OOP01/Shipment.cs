@@ -38,7 +38,7 @@ namespace C50_GSatTue_OOP01
             {
                 if (!String.IsNullOrWhiteSpace(value))
                 {
-                    trackingCode = value;
+                    description = value;
                 }
             }
         }
